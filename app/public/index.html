@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandboxproj</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Sandboxproj</h1><span>JavaScript playground · runs in an isolated sandbox, no network</span></header>
+<main>
+  <section>
+    <textarea id="code" spellcheck="false" aria-label="JavaScript code">// Write JavaScript here and press Run
+const squares = [1, 2, 3, 4].map(n => n * n);
+console.log('squares:', squares);
+</textarea>
+    <div class="bar">
+      <button id="run">▶ Run</button>
+      <button id="clear" class="ghost">Clear output</button>
+      <span id="status"></span>
+    </div>
+  </section>
+  <section>
+    <pre id="out" aria-live="polite"></pre>
+  </section>
+</main>
+<iframe id="sandbox" sandbox="allow-scripts" title="sandbox" hidden></iframe>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

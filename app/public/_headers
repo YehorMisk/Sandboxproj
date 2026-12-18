@@ -1,0 +1,5 @@
+/*
+  Content-Security-Policy: default-src 'self'; frame-src https://*.workers.dev https://*.pages.dev http://localhost:8788; object-src 'none'; base-uri 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
